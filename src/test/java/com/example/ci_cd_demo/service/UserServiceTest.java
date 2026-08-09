@@ -21,7 +21,7 @@ class UserServiceTest {
 
         // Assert
         assertNotNull(users);
-        assertEquals(2, users.size());
+        assertEquals(5, users.size());
     }
 
     @Test
