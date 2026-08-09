@@ -40,4 +40,9 @@ public class UserController {
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(createdUser);
     }
+
+    @GetMapping("/count")
+    public int getUserCount(){
+        return userService.getAllUser().size();
+    }
 }
